@@ -1,7 +1,7 @@
 {
   "AWSEBDockerrunVersion": "1",
   "Image": {
-    "Name": "syncfusion/boldbi:17.3.14",
+    "Name": "syncfusion/boldbi:17.4.9",
     "Update": "true"
   },
   "Ports": [
