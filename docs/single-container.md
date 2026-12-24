@@ -22,7 +22,7 @@
       ```sh
       services:
         boldbi:
-          image: syncfusion/boldbi:17.3.14
+          image: syncfusion/boldbi:17.4.9
           restart: always
           ports:
             - 8085:80
