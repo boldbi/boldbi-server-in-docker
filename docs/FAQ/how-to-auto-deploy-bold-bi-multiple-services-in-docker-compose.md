@@ -26,7 +26,7 @@ This section allows you to deploy [Bold BI](https://www.boldbi.com/) in docker-c
 services:
   id-web:
     container_name: id_web_container
-    image: syncfusion/bold-identity:17.3.14
+    image: syncfusion/bold-identity:17.4.9
     restart: always
     environment:
       - APP_BASE_URL=<app_base_url>
@@ -44,7 +44,7 @@ services:
 
   id-api:
     container_name: id_api_container
-    image: syncfusion/bold-identity-api:17.3.14
+    image: syncfusion/bold-identity-api:17.4.9
     restart: always
     environment:
       - DEPLOY_MODE=docker_multi_container
@@ -63,7 +63,7 @@ services:
 
   id-ums:
     container_name: id_ums_container
-    image: syncfusion/bold-ums:17.3.14
+    image: syncfusion/bold-ums:17.4.9
     restart: always
     environment:
       - DEPLOY_MODE=docker_multi_container
@@ -92,7 +92,7 @@ services:
 
   bi-web:
     container_name: bi_web_container
-    image: syncfusion/boldbi-server:17.3.14
+    image: syncfusion/boldbi-server:17.4.9
     restart: always
     volumes: 
       - boldservices_data:/application/app_data
@@ -111,7 +111,7 @@ services:
 
   bi-api:
     container_name: bi_api_container
-    image: syncfusion/boldbi-server-api:17.3.14
+    image: syncfusion/boldbi-server-api:17.4.9
     restart: always
     volumes: 
       - boldservices_data:/application/app_data
@@ -130,7 +130,7 @@ services:
 
   bi-jobs:
     container_name: bi_jobs_container
-    image: syncfusion/boldbi-server-jobs:17.3.14
+    image: syncfusion/boldbi-server-jobs:17.4.9
     restart: always
     volumes: 
       - boldservices_data:/application/app_data
@@ -149,7 +149,7 @@ services:
 
   bi-dataservice:
     container_name: bi_dataservice_container
-    image: syncfusion/boldbi-designer:17.3.14
+    image: syncfusion/boldbi-designer:17.4.9
     restart: always
     environment:                         ## Refer README.md for available environment variables.
     #   - widget_bing_map_enable=false
@@ -173,7 +173,7 @@ services:
 
   bi-etl:
     container_name: bi_etl_container
-    image: syncfusion/bold-etl:17.3.14
+    image: syncfusion/bold-etl:17.4.9
     restart: always
     volumes:
       - boldservices_data:/application/app_data
@@ -192,7 +192,7 @@ services:
 
   bold-ai:
     container_name: bold_ai_container
-    image: syncfusion/bold-ai:17.3.14
+    image: syncfusion/bold-ai:17.4.9
     restart: always
     volumes:
       - boldservices_data:/application/app_data
@@ -211,7 +211,7 @@ services:
 
   boldbi-mcp-server:
     container_name: bold_mcp_container
-    image: syncfusion/boldbi-mcp-server:17.3.14
+    image: syncfusion/boldbi-mcp-server:17.4.9
     restart: always
     volumes:
       - boldservices_data:/application/app_data

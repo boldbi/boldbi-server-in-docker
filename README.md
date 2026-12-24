@@ -43,17 +43,17 @@ The following software requirements are necessary to run the Bold BI Enterprise 
 
 | Tags  | Last Modified(MM/DD/YYYY)| Purpose |
 | ------------- | ------------- | ------------- |
-| `17.3.14-eval` | 11/27/2026 | This Docker image is specifically designed to streamline the Bold BI evaluation process by integrating a PostgreSQL server within the Bold BI container. Please note that this image tag is intended for evaluation purposes only and should not be used in production environments. |
-| `17.3.14`, `latest` | 11/27/2026 | This tag is intended for production use. Select this variant if you prefer Debian as the base image for your deployment. |
+| `17.4.9-eval` | 12/24/2026 | This Docker image is specifically designed to streamline the Bold BI evaluation process by integrating a PostgreSQL server within the Bold BI container. Please note that this image tag is intended for evaluation purposes only and should not be used in production environments. |
+| `17.4.9`, `latest` | 12/24/2026 | This tag is intended for production use. Select this variant if you prefer Debian as the base image for your deployment. |
 
 # Deploying Bold BI Evaluation Image Using Docker Compose
 
-The eval tag (17.3.14-eval) is specifically designed to streamline the Bold BI evaluation process by integrating a PostgreSQL server within the Bold BI container. Please note that this image tag is intended for evaluation purposes only and should not be used in production environments. In this guide, we will demonstrate how to deploy the Bold BI evaluation image using Docker Compose, with volume mounts configured for data persistence.
+The eval tag (17.4.9-eval) is specifically designed to streamline the Bold BI evaluation process by integrating a PostgreSQL server within the Bold BI container. Please note that this image tag is intended for evaluation purposes only and should not be used in production environments. In this guide, we will demonstrate how to deploy the Bold BI evaluation image using Docker Compose, with volume mounts configured for data persistence.
 
 1. Download the Docker Compose file by using the following command.
 
    ```sh
-   curl -o docker-compose.yml "https://raw.githubusercontent.com/boldbi/boldbi-docker/v17.3.14/deploy/single-container-eval-no-license/docker-compose.yml"
+   curl -o docker-compose.yml "https://raw.githubusercontent.com/boldbi/boldbi-docker/v17.4.9/deploy/single-container-eval-no-license/docker-compose.yml"
    ```
 2. Run the command below. This command will start the Bold BI application container and display the Bold BI container logs, providing information about the installation status of the Bold BI application.
 
